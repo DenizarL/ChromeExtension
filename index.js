@@ -1,13 +1,3 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js"
-import { getDatabase } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js"
-
-const firebaseConfig = {
-    databaseURL: "https://leads-tracker-app-e5d42-default-rtdb.firebaseio.com/"
-}
-
-const app = initializeApp(firebaseConfig)
-const database = getDatabase(app)
-
 let myLeads = []
 const inputEl = document.getElementById("input-el")
 const inputBtn = document.getElementById("input-btn")
